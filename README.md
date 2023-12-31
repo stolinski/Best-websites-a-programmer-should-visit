@@ -246,6 +246,7 @@ When learning CS there are some useful sites you must know to get always informe
 # Tutorials
   * [Tutorialspoint ](http://www.tutorialspoint.com/)
   * [W3Schools Online Web Tutorials ](http://www.w3schools.com/)
+  * [The Odin Project] (https://www.theodinproject.com/) : Self Paced Web Development curriculum teaching full stack JavaScript or Javascirpt and Ruby on Rails
   * [Open Data Structures ](http://opendatastructures.org/) : Excellent resource for learning about DS and algos , provides code in various languages C++ , Java , pseudocode
   * [Data Structures and Algorithms by John Morris ](http://oopweb.com/Algorithms/Documents/PLDS210/VolumeFrames.html) : another good source with code and its analysis
   * [CMSI 281: Data Structures ](http://cs.lmu.edu/~ray/classes/dsa/) : light weight introduction to DS
